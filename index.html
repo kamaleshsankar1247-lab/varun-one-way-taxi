@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Book reliable one-way and round-trip taxis with Varun One Way Taxi." name="description"/>
+<link rel="preconnect" href="https://commons.wikimedia.org"/>
+<link rel="preconnect" href="https://upload.wikimedia.org"/>
+<link rel="preload" as="image" href="assets/taxi-hero.webp" type="image/webp" fetchpriority="high"/>
+<title>Varun One Way Taxi | Your Journey, Our Priority</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&amp;family=Poppins:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+<!-- HEADER -->
+<header class="site-header">
+<nav aria-label="Main navigation" class="navbar container">
+<a class="brand" href="index.html"><img class="brand-logo" src="assets/varun-logo.webp" alt="Varun One Way Taxi logo" decoding="async"/></a>
+<button aria-expanded="false" aria-label="Open navigation menu" class="menu-toggle" id="menuToggle" type="button"><span></span><span></span><span></span></button>
+<div class="nav-menu" id="navMenu">
+<a class="nav-link active" href="index.html">Home</a><a class="nav-link" href="about.html">About Us</a><a class="nav-link" href="cars.html">Our Cars</a><a class="nav-link" href="services.html">Services</a>
+<button aria-expanded="false" class="nav-link dropdown-trigger" data-menu="cities" type="button">Cabs <span class="dropdown-arrow"></span></button>
+<button aria-expanded="false" class="nav-link dropdown-trigger" data-menu="trips" type="button">Book a Trip <span class="dropdown-arrow"></span></button>
+<a class="nav-link" href="contact.html">Contact</a>
+<a class="nav-cta" href="book-trip.html">Book Now <span>↗</span></a>
+<div aria-hidden="true" class="mega-panel" id="megaPanel">
+<div class="mega-content" data-panel="cities">
+<div class="mega-heading">
+<span>VARUN ONE WAY TAXI</span><h2>Popular Cities</h2>
+<p>Choose your city to view routes, distances and vehicle-wise fares.</p>
+<a class="mega-button" href="book-trip.html">Book Your Ride →</a>
+<a class="mega-more" href="#serviceable-cities">Explore all districts →</a>
+</div>
+<div class="mega-links cities-25"><a href="city-pages/chennai.html" data-img="assets/districts/chennai.webp" style="--i:0">Chennai</a>
+<a href="city-pages/kancheepuram.html" data-img="https://commons.wikimedia.org/wiki/Special:FilePath/KANCHI_KAILASANATHAR_TEMPLE_ARCHITECTURE.jpg?width=500" style="--i:1">Kancheepuram</a>
+<a href="city-pages/vellore.html" data-img="https://commons.wikimedia.org/wiki/Special:FilePath/Vellore_Fort_Tamil_Nadu-4.jpg?width=500" style="--i:2">Vellore</a>
+<a href="city-pages/tiruvannamalai.html" data-img="assets/districts/tiruvannamalai.webp" style="--i:3">Tiruvannamalai</a>
+<a href="city-pages/villupuram.html" data-img="assets/districts/villupuram.webp" style="--i:4">Viluppuram</a>
+<a href="city-pages/cuddalore.html" data-img="https://commons.wikimedia.org/wiki/Special:FilePath/Pichavaram_mangrove_forest_panorama.jpg?width=500" style="--i:5">Cuddalore</a>
+<a href="city-pages/krishnagiri.html" data-img="https://commons.wikimedia.org/wiki/Special:FilePath/KRP_Dam.jpg?width=500" style="--i:6">Krishnagiri</a>
+<a href="city-pages/dharmapuri.html" data-img="https://commons.wikimedia.org/wiki/Special:FilePath/Hogenakkal_Falls%2CTamil_Nadu.jpg?width=500" style="--i:7">Dharmapuri</a>
+<a href="city-pages/salem.html" data-img="https://commons.wikimedia.org/wiki/Special:FilePath/Ornamental_lake-1-yercaud-salem-India.JPG?width=500" style="--i:8">Salem</a>
+<a href="city-pages/namakkal.html" data-img="https://commons.wikimedia.org/wiki/Special:FilePath/Namakkal_Fort_%282%29.jpg?width=500" style="--i:9">Namakkal</a>
+<a href="city-pages/erode.html" data-img="https://commons.wikimedia.org/wiki/Special:FilePath/Bhavani-Kaveri-Sangamam.JPG?width=500" style="--i:10">Erode</a>
+<a href="city-pages/tirupur.html" data-img="https://commons.wikimedia.org/wiki/Special:FilePath/Amaravathi_Dam_view.jpg?width=500" style="--i:11">Tiruppur</a>
+<a href="city-pages/coimbatore.html" data-img="assets/districts/coimbatore.webp" style="--i:12">Coimbatore</a>
+<a href="city-pages/the-nilgiris.html" data-img="https://commons.wikimedia.org/wiki/Special:FilePath/Tea_Fields_Nilgiris_Ranges_Mynala_Dec25_A7CR_09866.jpg?width=500" style="--i:13">The Nilgiris</a>
+<a href="city-pages/karur.html" data-img="https://commons.wikimedia.org/wiki/Special:FilePath/Kalyana_Pasupatheewarar_Temple.JPG?width=500" style="--i:14">Karur</a>
+<a href="city-pages/trichy.html" data-img="assets/districts/trichy.webp" style="--i:15">Tiruchirappalli (Trichy)</a>
+<a href="city-pages/thanjavur.html" data-img="https://commons.wikimedia.org/wiki/Special:FilePath/A_view_of_Brihadeeswarar_Temple.jpg?width=500" style="--i:16">Thanjavur</a>
+<a href="city-pages/nagapattinam.html" data-img="https://commons.wikimedia.org/wiki/Special:FilePath/Basilica_of_Our_Lady_of_Good_Health_in_Velankanni%2C_Tamil_Nadu.jpg?width=500" style="--i:17">Nagapattinam</a>
+<a href="city-pages/dindigul.html" data-img="assets/districts/dindigul.webp" style="--i:18">Dindigul</a>
+<a href="city-pages/madurai.html" data-img="assets/districts/madurai.webp" style="--i:19">Madurai</a>
+<a href="city-pages/ramanathapuram.html" data-img="assets/districts/ramanathapuram.webp" style="--i:20">Ramanathapuram</a>
+<a href="city-pages/thoothukudi.html" data-img="https://commons.wikimedia.org/wiki/Special:FilePath/Tiruchendur_temple_seashore.jpg?width=500" style="--i:21">Thoothukudi</a>
+<a href="city-pages/tirunelveli.html" data-img="https://commons.wikimedia.org/wiki/Special:FilePath/Tirunelveli_Nellaiappar_Temple_1.jpg?width=500" style="--i:22">Tirunelveli</a>
+<a href="city-pages/tenkasi.html" data-img="https://commons.wikimedia.org/wiki/Special:FilePath/Courtallam_Main_Falls.JPG?width=500" style="--i:23">Tenkasi</a>
+<a href="city-pages/kanyakumari.html" data-img="https://commons.wikimedia.org/wiki/Special:FilePath/Vivekananda_Rock_Memorial%2C_Kanyakumari.jpg?width=500" style="--i:24">Kanyakumari</a>
+</div>
+<div class="mega-image"><img class="mega-district-img" alt="" aria-hidden="true"/><img class="mega-vehicle-img" alt="Etios sedan taxi" src="assets/etios-sedan.webp" srcset="assets/etios-sedan-640.webp 640w, assets/etios-sedan-1000.webp 1000w, assets/etios-sedan.webp 1672w" sizes="220px" loading="lazy" decoding="async"/></div>
+</div>
+<div class="mega-content" data-panel="trips">
+<div class="mega-heading">
+<span>PLAN YOUR JOURNEY</span><h2>Book a Trip</h2>
+<p>Send your pickup, destination and travel date to our booking team.</p>
+<a class="mega-button" href="book-trip.html">Open Booking Page →</a>
+</div>
+<div class="mega-links trip-links">
+<a href="book-trip.html?trip=One%20Way">One Way Trip →</a>
+<a href="book-trip.html?trip=Round%20Trip">Round Trip →</a>
+<a href="book-trip.html?trip=Airport%20Taxi">Airport Taxi →</a>
+</div>
+<div class="mega-image"><img alt="Innova Crysta taxi" src="assets/innova-crysta.webp" srcset="assets/innova-crysta-640.webp 640w, assets/innova-crysta-1000.webp 1000w, assets/innova-crysta.webp 1672w" sizes="220px" loading="lazy" decoding="async"/></div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<main>
+<!-- HERO -->
+<section class="hero" id="home">
+<div class="hero-shade"></div>
+<div class="container hero-content">
+<p class="eyebrow">
+<span></span>
+          SAFE · COMFORTABLE · RELIABLE
+        </p>
+<h1>Your journey.<br/><em>Our priority.</em></h1>
+<p class="hero-description">
+          Travel comfortably with dependable taxi service.
+          Choose your vehicle, share your route and let us take care
+          of the road ahead.
+        </p>
+<div class="hero-actions">
+<a class="button button-primary" href="book-trip.html">Book Your Ride →</a>
+<a class="button button-ghost" href="cars.html">Explore Our Cars</a>
+</div>
+<div class="hero-note">
+<span class="note-icon">✓</span>
+          Easy booking through WhatsApp
+        </div>
+</div>
+<div class="hero-bottom container">
+<span>ONE-WAY TAXI SERVICE</span>
+<span>TRAVEL MADE SIMPLE <b>✦</b></span>
+</div>
+</section>
+<!-- BOOKING AND ESTIMATION -->
+<section class="booking-section" id="booking">
+<div class="container">
+<form class="booking-card" id="bookingForm">
+<div class="booking-heading">
+<div>
+<p class="eyebrow dark-eyebrow">LET'S PLAN YOUR TRIP</p>
+<h2>Where would you like to go?</h2>
+</div>
+<span class="booking-badge">130 KM MINIMUM</span>
+</div>
+<div class="trip-switch" id="tripButtons">
+<button class="trip-option selected" data-trip="One Way" type="button">
+              One Way
+            </button>
+<button class="trip-option" data-trip="Round Trip" type="button">
+              Round Trip
+            </button>
+</div>
+<div class="form-grid"><div class="loc-pair">
+<div class="form-field loc-field" data-loc="pickup">
+<label class="loc-label" for="pickup">Pickup location</label>
+<div class="loc-box"><svg class="loc-pin pickup" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg><input id="pickup" name="pickup" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="pickupList" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="search" maxlength="150" placeholder="Type place, station or landmark" required/><button type="button" class="loc-clear" aria-label="Clear pickup location" hidden>✕</button></div>
+<div class="loc-list" id="pickupList" role="listbox" aria-label="Pickup location suggestions" hidden></div>
+<p class="loc-status" aria-live="polite"></p>
+</div>
+<button type="button" class="loc-swap" id="swapLocations" aria-label="Swap pickup and drop locations" title="Swap"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M7 4 3 8l4 4V9h9V7H7V4zm10 8v3H8v2h9v3l4-4-4-4z"/></svg></button>
+<div class="form-field loc-field" data-loc="drop">
+<label class="loc-label" for="drop">Drop location</label>
+<div class="loc-box"><svg class="loc-pin drop" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg><input id="drop" name="drop" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="dropList" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="search" maxlength="150" placeholder="Type place, station or landmark" required/><button type="button" class="loc-clear" aria-label="Clear drop location" hidden>✕</button></div>
+<div class="loc-list" id="dropList" role="listbox" aria-label="Drop location suggestions" hidden></div>
+<p class="loc-status" aria-live="polite"></p>
+</div>
+<div class="loc-map-wrap" id="locMapWrap" hidden><div id="locMap" role="img" aria-label="Map showing pickup A and drop B"></div></div>
+</div><label class="form-field"><span>Passenger name</span><input id="customerName" maxlength="80" autocomplete="name" name="name" placeholder="Enter your name" required="" type="text"/></label>
+<label class="form-field"><span>Pickup Date</span><input id="travelDate" name="pickupDate" required type="date"/></label>
+<label class="form-field return-field" id="returnField" hidden><span>Return Date</span><input id="returnDate" name="returnDate" type="date" disabled/></label>
+<label class="form-field"><span>Pickup time</span><select id="pickupTime" name="pickupTime" required><option value="">Select pickup time</option><option value="12:00 AM" data-minutes="0">12:00 AM</option><option value="12:30 AM" data-minutes="30">12:30 AM</option><option value="1:00 AM" data-minutes="60">1:00 AM</option><option value="1:30 AM" data-minutes="90">1:30 AM</option><option value="2:00 AM" data-minutes="120">2:00 AM</option><option value="2:30 AM" data-minutes="150">2:30 AM</option><option value="3:00 AM" data-minutes="180">3:00 AM</option><option value="3:30 AM" data-minutes="210">3:30 AM</option><option value="4:00 AM" data-minutes="240">4:00 AM</option><option value="4:30 AM" data-minutes="270">4:30 AM</option><option value="5:00 AM" data-minutes="300">5:00 AM</option><option value="5:30 AM" data-minutes="330">5:30 AM</option><option value="6:00 AM" data-minutes="360">6:00 AM</option><option value="6:30 AM" data-minutes="390">6:30 AM</option><option value="7:00 AM" data-minutes="420">7:00 AM</option><option value="7:30 AM" data-minutes="450">7:30 AM</option><option value="8:00 AM" data-minutes="480">8:00 AM</option><option value="8:30 AM" data-minutes="510">8:30 AM</option><option value="9:00 AM" data-minutes="540">9:00 AM</option><option value="9:30 AM" data-minutes="570">9:30 AM</option><option value="10:00 AM" data-minutes="600">10:00 AM</option><option value="10:30 AM" data-minutes="630">10:30 AM</option><option value="11:00 AM" data-minutes="660">11:00 AM</option><option value="11:30 AM" data-minutes="690">11:30 AM</option><option value="12:00 PM" data-minutes="720">12:00 PM</option><option value="12:30 PM" data-minutes="750">12:30 PM</option><option value="1:00 PM" data-minutes="780">1:00 PM</option><option value="1:30 PM" data-minutes="810">1:30 PM</option><option value="2:00 PM" data-minutes="840">2:00 PM</option><option value="2:30 PM" data-minutes="870">2:30 PM</option><option value="3:00 PM" data-minutes="900">3:00 PM</option><option value="3:30 PM" data-minutes="930">3:30 PM</option><option value="4:00 PM" data-minutes="960">4:00 PM</option><option value="4:30 PM" data-minutes="990">4:30 PM</option><option value="5:00 PM" data-minutes="1020">5:00 PM</option><option value="5:30 PM" data-minutes="1050">5:30 PM</option><option value="6:00 PM" data-minutes="1080">6:00 PM</option><option value="6:30 PM" data-minutes="1110">6:30 PM</option><option value="7:00 PM" data-minutes="1140">7:00 PM</option><option value="7:30 PM" data-minutes="1170">7:30 PM</option><option value="8:00 PM" data-minutes="1200">8:00 PM</option><option value="8:30 PM" data-minutes="1230">8:30 PM</option><option value="9:00 PM" data-minutes="1260">9:00 PM</option><option value="9:30 PM" data-minutes="1290">9:30 PM</option><option value="10:00 PM" data-minutes="1320">10:00 PM</option><option value="10:30 PM" data-minutes="1350">10:30 PM</option><option value="11:00 PM" data-minutes="1380">11:00 PM</option><option value="11:30 PM" data-minutes="1410">11:30 PM</option></select></label>
+<label class="form-field">
+<span>Your contact number</span>
+<input id="customerPhone" maxlength="18" inputmode="tel" autocomplete="tel" name="customerPhone" placeholder="Enter your mobile number" required="" type="tel"/>
+</label>
+<label class="form-field">
+<span>Choose your car</span>
+<select id="vehicle" name="vehicle" required="">
+<option value="Sedan">Sedan</option>
+<option value="Etios">Etios</option>
+<option value="SUV">SUV</option>
+<option value="Innova Crysta">Innova Crysta</option>
+</select>
+</label>
+</div>
+<div class="form-bottom booking-actions">
+<p class="privacy-consent"><a href="privacy-policy.html" target="_blank" rel="noopener">Privacy Policy</a></p>
+<button class="button whatsapp-booking-button" id="whatsappBookingButton" type="button"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16 2.7C8.7 2.7 2.8 8.5 2.8 15.7c0 2.3.6 4.5 1.7 6.4L2.7 29l7.1-1.8c1.9 1 4 1.5 6.2 1.5h.1c7.2 0 13.1-5.9 13.1-13.1 0-3.5-1.4-6.8-3.8-9.2A13 13 0 0 0 16 2.7zm0 23.6h-.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.2 1.1 1.1-4.1-.3-.4a10.8 10.8 0 0 1-1.7-5.8C5 9.4 10 4.4 16.1 4.4c3 0 5.8 1.2 7.9 3.3s3.3 4.9 3.3 7.9c0 6.1-5 11.1-11.2 11.1z"/><path fill="currentColor" d="M22.1 18.4c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.7-1.7-.9-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.3 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>Get Estimation</button>
+</div>
+<p aria-live="polite" class="form-message" id="formMessage" role="status"></p>
+<!-- CAB SELECTION -->
+
+<div class="cab-estimator">
+<div class="estimator-title-row">
+<div>
+<p class="eyebrow dark-eyebrow">CHOOSE YOUR CAB</p>
+<h3>Select your vehicle</h3>
+</div>
+<span class="estimator-note">Rates per kilometre</span>
+</div>
+<div aria-label="Choose your cab" class="cab-choice-grid" role="group">
+<button aria-pressed="true" class="cab-choice selected" data-cab="Sedan" type="button">
+<span class="cab-rate">₹15/Km</span>
+
+<img alt="Sedan car" class="cab-vehicle-thumb" loading="lazy" src="assets/sedan-640.webp" decoding="async"/><span class="vehicle-seats">4 passengers + driver</span><strong>SEDAN</strong>
+</button>
+<button aria-pressed="false" class="cab-choice" data-cab="Etios" type="button">
+<span class="cab-rate">₹15/Km</span>
+
+<img alt="Etios sedan" class="cab-vehicle-thumb" loading="lazy" src="assets/etios-sedan-640.webp" decoding="async"/><span class="vehicle-seats">4 passengers + driver</span><strong>ETIOS</strong>
+</button>
+<button aria-pressed="false" class="cab-choice" data-cab="SUV" type="button">
+<span class="cab-rate">₹20/Km</span>
+
+<img alt="SUV car" class="cab-vehicle-thumb" loading="lazy" src="assets/suv-ertiga-640.webp" decoding="async"/><span class="vehicle-seats">6 passengers + driver</span><strong>SUV</strong>
+</button>
+<button aria-pressed="false" class="cab-choice" data-cab="Innova Crysta" type="button">
+<span class="cab-rate">₹20/Km</span>
+
+<img alt="Innova Crysta" class="cab-vehicle-thumb" loading="lazy" src="assets/innova-crysta-640.webp" decoding="async"/><span class="vehicle-seats">7 passengers + driver</span><strong>INNOVA CRYSTA</strong>
+</button>
+</div>
+<!-- FARE ESTIMATE -->
+
+</div>
+
+
+
+<input id="routeDistance" name="routeDistance" type="hidden" value=""/><div class="hp-field" aria-hidden="true"><label>Leave this field empty<input id="hpWebsite" name="website" type="text" tabindex="-1" autocomplete="off"/></label></div></form>
+</div>
+</section>
+<!-- POPULAR TRAVEL SUGGESTIONS -->
+<section class="section suggestions-section" id="popular-suggestions">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow dark-eyebrow">EXPLORE TRIP IDEAS</p>
+      <h2>Popular Travel Suggestions</h2>
+      <p>Find inspiration for your next journey with Varun One Way Taxi.</p>
+    </div>
+    <div class="suggestion-grid">
+      <a class="suggestion-card" href="book-trip.html?trip=Waterfalls">
+        <img src="assets/travel-weekend-getaways.jpg" alt="Waterfalls and green forest escape" loading="lazy"/>
+        <span>Waterfalls</span>
+      </a>
+      <a class="suggestion-card" href="book-trip.html?trip=Coastal">
+        <img src="assets/districts/ramanathapuram.webp" alt="Coastal travel" loading="lazy" decoding="async"/>
+        <span>Coastal</span>
+      </a>
+      <a class="suggestion-card" href="book-trip.html?trip=Hill%20Stations">
+        <img src="assets/travel-hill-stations.jpg" alt="Tea gardens and mountain scenery" loading="lazy"/>
+        <span>Hill Stations</span>
+      </a>
+      <a class="suggestion-card" href="book-trip.html?trip=Temple%20Tours">
+        <img src="assets/districts/tiruvannamalai.webp" alt="Temple tour" loading="lazy" decoding="async"/>
+        <span>Temple Tours</span>
+      </a>
+    </div>
+  </div>
+</section>
+<!-- ABOUT US -->
+<section class="why-section" id="about">
+<div class="container why-grid">
+<div class="why-photo">
+<img alt="Comfortable car interior" src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" srcset="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&amp;fit=crop&amp;w=600&amp;q=85 600w, https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&amp;fit=crop&amp;w=1100&amp;q=85 1100w" sizes="(max-width: 760px) 100vw, 560px" loading="lazy" decoding="async"/>
+
+</div>
+<div class="why-copy">
+<p class="eyebrow">ABOUT VARUN ONE WAY TAXI</p>
+<h2>Every road feels better with a reliable ride.</h2>
+<p>
+            We aim to make your travel simple, comfortable and convenient.
+            From sharing your pickup point to confirming your ride, our
+            booking process is designed to be straightforward.
+          </p>
+<ul class="check-list">
+<li><span>✓</span> Simple WhatsApp booking</li>
+<li><span>✓</span> Multiple vehicle choices</li>
+<li><span>✓</span> One-way trip enquiries</li>
+</ul>
+<a class="button button-light" href="#contact">Get in Touch →</a>
+</div>
+</div>
+</section>
+<!-- SERVICES -->
+<section class="section services-section" id="services">
+<div class="container">
+<div class="section-heading">
+<p class="eyebrow dark-eyebrow">HOW WE CAN HELP</p>
+<h2>Travel services for every plan</h2>
+<p>Tell us what your journey needs. Contact us to check vehicle availability and pricing.</p>
+</div>
+<div class="service-grid">
+<!-- ONE-WAY TRIPS -->
+<article class="service-card">
+<span class="service-icon">↗</span>
+<h3>One-way Trips</h3>
+<p>Travel between cities without paying for an unnecessary return journey. A convenient choice for intercity travel.</p>
+<a class="service-card-link" href="book-trip.html?trip=One%20Way">Plan a one-way trip <span aria-hidden="true">→</span></a>
+</article>
+<!-- AIRPORT TRANSFERS -->
+<article class="service-card">
+<span class="service-icon">✈</span>
+<h3>Airport Transfers</h3>
+<p>Arrange a timely pickup or drop-off for a smoother journey to or from the airport.</p>
+<a class="service-card-link" href="book-trip.html?trip=Airport%20Taxi">Book an airport ride <span aria-hidden="true">→</span></a>
+</article>
+<!-- OUTSTATION TRAVEL -->
+<article class="service-card">
+<span class="service-icon">⌖</span>
+<h3>Outstation Travel</h3>
+<p>Travel between towns and cities with a vehicle that suits your route and travel plans.</p>
+<a class="service-card-link" href="book-trip.html?trip=Round%20Trip">Explore outstation travel <span aria-hidden="true">→</span></a>
+</article>
+<!-- FAMILY TRAVEL -->
+<article class="service-card">
+<span class="service-icon">♧</span>
+<h3>Family Travel</h3>
+<p>Choose a comfortable cab with suitable seating and luggage space for your family journey.</p>
+<a class="service-card-link" href="book-trip.html?trip=Round%20Trip">Plan family travel <span aria-hidden="true">→</span></a>
+</article>
+</div>
+</div>
+</section>
+<!-- CABS: 25 IMPORTANT DISTRICTS -->
+<section class="section cabs-districts-section" id="cabs">
+<div class="container">
+<div class="section-heading">
+<p>Pick your district to see popular one-way routes, distances and vehicle-wise fares.</p>
+</div>
+<div class="fare-guide">
+<h3>Transparent Pricing, Stress-Free Travel</h3>
+<p>Know your estimated travel cost in advance with clear pricing, comfortable vehicles, and no unexpected surprises. Plan your journey with confidence.</p>
+</div>
+<div class="district-grid">
+<a class="district-card" href="city-pages/chennai.html" style="--i:0" data-tilt><img src="assets/districts/chennai.webp" alt="Chennai district, Tamil Nadu" loading="lazy" decoding="async" onerror="this.closest('.district-card').classList.add('no-photo');this.remove();"/><span class="district-name">Chennai</span><span class="district-go">View routes <b>→</b></span></a>
+<a class="district-card" href="city-pages/kancheepuram.html" style="--i:1" data-tilt><img src="https://commons.wikimedia.org/wiki/Special:FilePath/KANCHI_KAILASANATHAR_TEMPLE_ARCHITECTURE.jpg?width=960" alt="Kancheepuram district, Tamil Nadu" loading="lazy" decoding="async" onerror="this.closest('.district-card').classList.add('no-photo');this.remove();" srcset="https://commons.wikimedia.org/wiki/Special:FilePath/KANCHI_KAILASANATHAR_TEMPLE_ARCHITECTURE.jpg?width=500 500w, https://commons.wikimedia.org/wiki/Special:FilePath/KANCHI_KAILASANATHAR_TEMPLE_ARCHITECTURE.jpg?width=960 960w" sizes="(max-width: 600px) 50vw, (max-width: 1020px) 33vw, 240px"/><span class="district-name">Kancheepuram</span><span class="district-go">View routes <b>→</b></span></a>
+<a class="district-card" href="city-pages/vellore.html" style="--i:2" data-tilt><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Vellore_Fort_Tamil_Nadu-4.jpg?width=960" alt="Vellore district, Tamil Nadu" loading="lazy" decoding="async" onerror="this.closest('.district-card').classList.add('no-photo');this.remove();" srcset="https://commons.wikimedia.org/wiki/Special:FilePath/Vellore_Fort_Tamil_Nadu-4.jpg?width=500 500w, https://commons.wikimedia.org/wiki/Special:FilePath/Vellore_Fort_Tamil_Nadu-4.jpg?width=960 960w" sizes="(max-width: 600px) 50vw, (max-width: 1020px) 33vw, 240px"/><span class="district-name">Vellore</span><span class="district-go">View routes <b>→</b></span></a>
+<a class="district-card" href="city-pages/tiruvannamalai.html" style="--i:3" data-tilt><img src="assets/districts/tiruvannamalai.webp" alt="Tiruvannamalai district, Tamil Nadu" loading="lazy" decoding="async" onerror="this.closest('.district-card').classList.add('no-photo');this.remove();"/><span class="district-name">Tiruvannamalai</span><span class="district-go">View routes <b>→</b></span></a>
+<a class="district-card" href="city-pages/villupuram.html" style="--i:4" data-tilt><img src="assets/districts/villupuram.webp" alt="Viluppuram district, Tamil Nadu" loading="lazy" decoding="async" onerror="this.closest('.district-card').classList.add('no-photo');this.remove();"/><span class="district-name">Viluppuram</span><span class="district-go">View routes <b>→</b></span></a>
+<a class="district-card" href="city-pages/cuddalore.html" style="--i:5" data-tilt><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pichavaram_mangrove_forest_panorama.jpg?width=960" alt="Cuddalore district, Tamil Nadu" loading="lazy" decoding="async" onerror="this.closest('.district-card').classList.add('no-photo');this.remove();" srcset="https://commons.wikimedia.org/wiki/Special:FilePath/Pichavaram_mangrove_forest_panorama.jpg?width=500 500w, https://commons.wikimedia.org/wiki/Special:FilePath/Pichavaram_mangrove_forest_panorama.jpg?width=960 960w" sizes="(max-width: 600px) 50vw, (max-width: 1020px) 33vw, 240px"/><span class="district-name">Cuddalore</span><span class="district-go">View routes <b>→</b></span></a>
+<a class="district-card" href="city-pages/krishnagiri.html" style="--i:6" data-tilt><img src="https://commons.wikimedia.org/wiki/Special:FilePath/KRP_Dam.jpg?width=960" alt="Krishnagiri district, Tamil Nadu" loading="lazy" decoding="async" onerror="this.closest('.district-card').classList.add('no-photo');this.remove();" srcset="https://commons.wikimedia.org/wiki/Special:FilePath/KRP_Dam.jpg?width=500 500w, https://commons.wikimedia.org/wiki/Special:FilePath/KRP_Dam.jpg?width=960 960w" sizes="(max-width: 600px) 50vw, (max-width: 1020px) 33vw, 240px"/><span class="district-name">Krishnagiri</span><span class="district-go">View routes <b>→</b></span></a>
+<a class="district-card" href="city-pages/dharmapuri.html" style="--i:7" data-tilt><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hogenakkal_Falls%2CTamil_Nadu.jpg?width=960" srcset="https://commons.wikimedia.org/wiki/Special:FilePath/Hogenakkal_Falls%2CTamil_Nadu.jpg?width=500 500w, https://commons.wikimedia.org/wiki/Special:FilePath/Hogenakkal_Falls%2CTamil_Nadu.jpg?width=960 960w" sizes="(max-width: 600px) 50vw, (max-width: 1020px) 33vw, 240px" alt="Dharmapuri district, Tamil Nadu" loading="lazy" decoding="async" onerror="this.closest('.district-card').classList.add('no-photo');this.remove();"/><span class="district-name">Dharmapuri</span><span class="district-go">View routes <b>→</b></span></a>
+<a class="district-card" href="city-pages/salem.html" style="--i:8" data-tilt><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ornamental_lake-1-yercaud-salem-India.JPG?width=960" alt="Salem district, Tamil Nadu" loading="lazy" decoding="async" onerror="this.closest('.district-card').classList.add('no-photo');this.remove();" srcset="https://commons.wikimedia.org/wiki/Special:FilePath/Ornamental_lake-1-yercaud-salem-India.JPG?width=500 500w, https://commons.wikimedia.org/wiki/Special:FilePath/Ornamental_lake-1-yercaud-salem-India.JPG?width=960 960w" sizes="(max-width: 600px) 50vw, (max-width: 1020px) 33vw, 240px"/><span class="district-name">Salem</span><span class="district-go">View routes <b>→</b></span></a>
+<a class="district-card" href="city-pages/namakkal.html" style="--i:9" data-tilt><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Namakkal_Fort_%282%29.jpg?width=960" srcset="https://commons.wikimedia.org/wiki/Special:FilePath/Namakkal_Fort_%282%29.jpg?width=500 500w, https://commons.wikimedia.org/wiki/Special:FilePath/Namakkal_Fort_%282%29.jpg?width=960 960w" sizes="(max-width: 600px) 50vw, (max-width: 1020px) 33vw, 240px" alt="Namakkal district, Tamil Nadu" loading="lazy" decoding="async" onerror="this.closest('.district-card').classList.add('no-photo');this.remove();"/><span class="district-name">Namakkal</span><span class="district-go">View routes <b>→</b></span></a>
+<a class="district-card" href="city-pages/erode.html" style="--i:10" data-tilt><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bhavani-Kaveri-Sangamam.JPG?width=960" alt="Erode district, Tamil Nadu" loading="lazy" decoding="async" onerror="this.closest('.district-card').classList.add('no-photo');this.remove();" srcset="https://commons.wikimedia.org/wiki/Special:FilePath/Bhavani-Kaveri-Sangamam.JPG?width=500 500w, https://commons.wikimedia.org/wiki/Special:FilePath/Bhavani-Kaveri-Sangamam.JPG?width=960 960w" sizes="(max-width: 600px) 50vw, (max-width: 1020px) 33vw, 240px"/><span class="district-name">Erode</span><span class="district-go">View routes <b>→</b></span></a>
+<a class="district-card" href="city-pages/tirupur.html" style="--i:11" data-tilt><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Amaravathi_Dam_view.jpg?width=960" srcset="https://commons.wikimedia.org/wiki/Special:FilePath/Amaravathi_Dam_view.jpg?width=500 500w, https://commons.wikimedia.org/wiki/Special:FilePath/Amaravathi_Dam_view.jpg?width=960 960w" sizes="(max-width: 600px) 50vw, (max-width: 1020px) 33vw, 240px" alt="Tiruppur district, Tamil Nadu" loading="lazy" decoding="async" onerror="this.closest('.district-card').classList.add('no-photo');this.remove();"/><span class="district-name">Tiruppur</span><span class="district-go">View routes <b>→</b></span></a>
+<a class="district-card" href="city-pages/coimbatore.html" style="--i:12" data-tilt><img src="assets/districts/coimbatore.webp" alt="Coimbatore district, Tamil Nadu" loading="lazy" decoding="async" onerror="this.closest('.district-card').classList.add('no-photo');this.remove();"/><span class="district-name">Coimbatore</span><span class="district-go">View routes <b>→</b></span></a>
+<a class="district-card" href="city-pages/the-nilgiris.html" style="--i:13" data-tilt><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tea_Fields_Nilgiris_Ranges_Mynala_Dec25_A7CR_09866.jpg?width=960" alt="The Nilgiris district, Tamil Nadu" loading="lazy" decoding="async" onerror="this.closest('.district-card').classList.add('no-photo');this.remove();" srcset="https://commons.wikimedia.org/wiki/Special:FilePath/Tea_Fields_Nilgiris_Ranges_Mynala_Dec25_A7CR_09866.jpg?width=500 500w, https://commons.wikimedia.org/wiki/Special:FilePath/Tea_Fields_Nilgiris_Ranges_Mynala_Dec25_A7CR_09866.jpg?width=960 960w" sizes="(max-width: 600px) 50vw, (max-width: 1020px) 33vw, 240px"/><span class="district-name">The Nilgiris</span><span class="district-go">View routes <b>→</b></span></a>
+<a class="district-card" href="city-pages/karur.html" style="--i:14" data-tilt><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kalyana_Pasupatheewarar_Temple.JPG?width=960" srcset="https://commons.wikimedia.org/wiki/Special:FilePath/Kalyana_Pasupatheewarar_Temple.JPG?width=500 500w, https://commons.wikimedia.org/wiki/Special:FilePath/Kalyana_Pasupatheewarar_Temple.JPG?width=960 960w" sizes="(max-width: 600px) 50vw, (max-width: 1020px) 33vw, 240px" alt="Karur district, Tamil Nadu" loading="lazy" decoding="async" onerror="this.closest('.district-card').classList.add('no-photo');this.remove();"/><span class="district-name">Karur</span><span class="district-go">View routes <b>→</b></span></a>
+<a class="district-card" href="city-pages/trichy.html" style="--i:15" data-tilt><img src="assets/districts/trichy.webp" alt="Tiruchirappalli (Trichy) district, Tamil Nadu" loading="lazy" decoding="async" onerror="this.closest('.district-card').classList.add('no-photo');this.remove();"/><span class="district-name">Trichy</span><span class="district-go">View routes <b>→</b></span></a>
+<a class="district-card" href="city-pages/thanjavur.html" style="--i:16" data-tilt><img src="https://commons.wikimedia.org/wiki/Special:FilePath/A_view_of_Brihadeeswarar_Temple.jpg?width=960" alt="Thanjavur district, Tamil Nadu" loading="lazy" decoding="async" onerror="this.closest('.district-card').classList.add('no-photo');this.remove();" srcset="https://commons.wikimedia.org/wiki/Special:FilePath/A_view_of_Brihadeeswarar_Temple.jpg?width=500 500w, https://commons.wikimedia.org/wiki/Special:FilePath/A_view_of_Brihadeeswarar_Temple.jpg?width=960 960w" sizes="(max-width: 600px) 50vw, (max-width: 1020px) 33vw, 240px"/><span class="district-name">Thanjavur</span><span class="district-go">View routes <b>→</b></span></a>
+<a class="district-card" href="city-pages/nagapattinam.html" style="--i:17" data-tilt><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Basilica_of_Our_Lady_of_Good_Health_in_Velankanni%2C_Tamil_Nadu.jpg?width=960" alt="Nagapattinam district, Tamil Nadu" loading="lazy" decoding="async" onerror="this.closest('.district-card').classList.add('no-photo');this.remove();" srcset="https://commons.wikimedia.org/wiki/Special:FilePath/Basilica_of_Our_Lady_of_Good_Health_in_Velankanni%2C_Tamil_Nadu.jpg?width=500 500w, https://commons.wikimedia.org/wiki/Special:FilePath/Basilica_of_Our_Lady_of_Good_Health_in_Velankanni%2C_Tamil_Nadu.jpg?width=960 960w" sizes="(max-width: 600px) 50vw, (max-width: 1020px) 33vw, 240px"/><span class="district-name">Nagapattinam</span><span class="district-go">View routes <b>→</b></span></a>
+<a class="district-card" href="city-pages/dindigul.html" style="--i:18" data-tilt><img src="assets/districts/dindigul.webp" alt="Dindigul district, Tamil Nadu" loading="lazy" decoding="async" onerror="this.closest('.district-card').classList.add('no-photo');this.remove();"/><span class="district-name">Dindigul</span><span class="district-go">View routes <b>→</b></span></a>
+<a class="district-card" href="city-pages/madurai.html" style="--i:19" data-tilt><img src="assets/districts/madurai.webp" alt="Madurai district, Tamil Nadu" loading="lazy" decoding="async" onerror="this.closest('.district-card').classList.add('no-photo');this.remove();"/><span class="district-name">Madurai</span><span class="district-go">View routes <b>→</b></span></a>
+<a class="district-card" href="city-pages/ramanathapuram.html" style="--i:20" data-tilt><img src="assets/districts/ramanathapuram.webp" alt="Ramanathapuram district, Tamil Nadu" loading="lazy" decoding="async" onerror="this.closest('.district-card').classList.add('no-photo');this.remove();"/><span class="district-name">Ramanathapuram</span><span class="district-go">View routes <b>→</b></span></a>
+<a class="district-card" href="city-pages/thoothukudi.html" style="--i:21" data-tilt><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tiruchendur_temple_seashore.jpg?width=960" alt="Thoothukudi district, Tamil Nadu" loading="lazy" decoding="async" onerror="this.closest('.district-card').classList.add('no-photo');this.remove();" srcset="https://commons.wikimedia.org/wiki/Special:FilePath/Tiruchendur_temple_seashore.jpg?width=500 500w, https://commons.wikimedia.org/wiki/Special:FilePath/Tiruchendur_temple_seashore.jpg?width=960 960w" sizes="(max-width: 600px) 50vw, (max-width: 1020px) 33vw, 240px"/><span class="district-name">Thoothukudi</span><span class="district-go">View routes <b>→</b></span></a>
+<a class="district-card" href="city-pages/tirunelveli.html" style="--i:22" data-tilt><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tirunelveli_Nellaiappar_Temple_1.jpg?width=960" alt="Tirunelveli district, Tamil Nadu" loading="lazy" decoding="async" onerror="this.closest('.district-card').classList.add('no-photo');this.remove();" srcset="https://commons.wikimedia.org/wiki/Special:FilePath/Tirunelveli_Nellaiappar_Temple_1.jpg?width=500 500w, https://commons.wikimedia.org/wiki/Special:FilePath/Tirunelveli_Nellaiappar_Temple_1.jpg?width=960 960w" sizes="(max-width: 600px) 50vw, (max-width: 1020px) 33vw, 240px"/><span class="district-name">Tirunelveli</span><span class="district-go">View routes <b>→</b></span></a>
+<a class="district-card" href="city-pages/tenkasi.html" style="--i:23" data-tilt><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Courtallam_Main_Falls.JPG?width=960" srcset="https://commons.wikimedia.org/wiki/Special:FilePath/Courtallam_Main_Falls.JPG?width=500 500w, https://commons.wikimedia.org/wiki/Special:FilePath/Courtallam_Main_Falls.JPG?width=960 960w" sizes="(max-width: 600px) 50vw, (max-width: 1020px) 33vw, 240px" alt="Tenkasi district, Tamil Nadu" loading="lazy" decoding="async" onerror="this.closest('.district-card').classList.add('no-photo');this.remove();"/><span class="district-name">Tenkasi</span><span class="district-go">View routes <b>→</b></span></a>
+<a class="district-card" href="city-pages/kanyakumari.html" style="--i:24" data-tilt><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Vivekananda_Rock_Memorial%2C_Kanyakumari.jpg?width=960" alt="Kanyakumari district, Tamil Nadu" loading="lazy" decoding="async" onerror="this.closest('.district-card').classList.add('no-photo');this.remove();" srcset="https://commons.wikimedia.org/wiki/Special:FilePath/Vivekananda_Rock_Memorial%2C_Kanyakumari.jpg?width=500 500w, https://commons.wikimedia.org/wiki/Special:FilePath/Vivekananda_Rock_Memorial%2C_Kanyakumari.jpg?width=960 960w" sizes="(max-width: 600px) 50vw, (max-width: 1020px) 33vw, 240px"/><span class="district-name">Kanyakumari</span><span class="district-go">View routes <b>→</b></span></a>
+</div>
+<p class="district-more"><a class="button button-light" href="#serviceable-cities">Explore all 42 districts →</a></p>
+</div>
+</section>
+<!-- OUR SERVICEABLE CITIES IN TAMIL NADU -->
+<section class="section tn-section" id="serviceable-cities">
+<div class="container">
+<div class="section-heading">
+<p class="eyebrow dark-eyebrow">WHERE WE TRAVEL</p>
+<h2>Our Serviceable Cities in Tamil Nadu</h2>
+<p>From Chennai to Kanyakumari and from Coimbatore to the Bay of Bengal coast, book a one-way or round-trip cab across the state.</p>
+</div>
+<div class="tn-layout">
+<div class="tn-map-card" data-tilt-map>
+<div class="tn-map-stage">
+<svg class="tn-svg" viewBox="80 20 715 650" role="group" aria-label="Map of Tamil Nadu with district lines and markers for 25 serviceable districts" xmlns="http://www.w3.org/2000/svg">
+<image href="assets/tn-map.webp" x="0" y="0" width="795" height="692"/>
+<g class="tn-pins">
+<a class="tn-pin" href="city-pages/chennai.html" data-city="chennai" aria-label="Chennai taxi routes"><g transform="translate(690.3 100.6)"><g class="tn-marker"><path class="tn-drop" d="M0 0C-3-6-10-11-10-18a10 10 0 1 1 20 0C10-11 3-6 0 0Z"/><circle class="tn-hole" cy="-18" r="3.4"/></g><text class="tn-tip" y="-35" text-anchor="end">Chennai</text></g></a>
+<a class="tn-pin" href="city-pages/kancheepuram.html" data-city="kancheepuram" aria-label="Kancheepuram taxi routes"><g transform="translate(619.9 126.9)"><g class="tn-marker"><path class="tn-drop" d="M0 0C-3-6-10-11-10-18a10 10 0 1 1 20 0C10-11 3-6 0 0Z"/><circle class="tn-hole" cy="-18" r="3.4"/></g><text class="tn-tip" y="-35" text-anchor="middle">Kancheepuram</text></g></a>
+<a class="tn-pin" href="city-pages/vellore.html" data-city="vellore" aria-label="Vellore taxi routes"><g transform="translate(550.6 119.0)"><g class="tn-marker"><path class="tn-drop" d="M0 0C-3-6-10-11-10-18a10 10 0 1 1 20 0C10-11 3-6 0 0Z"/><circle class="tn-hole" cy="-18" r="3.4"/></g><text class="tn-tip" y="-35" text-anchor="middle">Vellore</text></g></a>
+<a class="tn-pin" href="city-pages/tiruvannamalai.html" data-city="tiruvannamalai" aria-label="Tiruvannamalai taxi routes"><g transform="translate(540.9 188.5)"><g class="tn-marker"><path class="tn-drop" d="M0 0C-3-6-10-11-10-18a10 10 0 1 1 20 0C10-11 3-6 0 0Z"/><circle class="tn-hole" cy="-18" r="3.4"/></g><text class="tn-tip" y="-35" text-anchor="middle">Tiruvannamalai</text></g></a>
+<a class="tn-pin" href="city-pages/villupuram.html" data-city="villupuram" aria-label="Viluppuram taxi routes"><g transform="translate(591.2 216.8)"><g class="tn-marker"><path class="tn-drop" d="M0 0C-3-6-10-11-10-18a10 10 0 1 1 20 0C10-11 3-6 0 0Z"/><circle class="tn-hole" cy="-18" r="3.4"/></g><text class="tn-tip" y="-35" text-anchor="middle">Viluppuram</text></g></a>
+<a class="tn-pin" href="city-pages/cuddalore.html" data-city="cuddalore" aria-label="Cuddalore taxi routes"><g transform="translate(623.4 235.4)"><g class="tn-marker"><path class="tn-drop" d="M0 0C-3-6-10-11-10-18a10 10 0 1 1 20 0C10-11 3-6 0 0Z"/><circle class="tn-hole" cy="-18" r="3.4"/></g><text class="tn-tip" y="-35" text-anchor="middle">Cuddalore</text></g></a>
+<a class="tn-pin" href="city-pages/krishnagiri.html" data-city="krishnagiri" aria-label="Krishnagiri taxi routes"><g transform="translate(437.0 161.0)"><g class="tn-marker"><path class="tn-drop" d="M0 0C-3-6-10-11-10-18a10 10 0 1 1 20 0C10-11 3-6 0 0Z"/><circle class="tn-hole" cy="-18" r="3.4"/></g><text class="tn-tip" y="-35" text-anchor="middle">Krishnagiri</text></g></a>
+<a class="tn-pin" href="city-pages/dharmapuri.html" data-city="dharmapuri" aria-label="Dharmapuri taxi routes"><g transform="translate(429.6 200.3)"><g class="tn-marker"><path class="tn-drop" d="M0 0C-3-6-10-11-10-18a10 10 0 1 1 20 0C10-11 3-6 0 0Z"/><circle class="tn-hole" cy="-18" r="3.4"/></g><text class="tn-tip" y="-35" text-anchor="middle">Dharmapuri</text></g></a>
+<a class="tn-pin" href="city-pages/salem.html" data-city="salem" aria-label="Salem taxi routes"><g transform="translate(426.7 247.6)"><g class="tn-marker"><path class="tn-drop" d="M0 0C-3-6-10-11-10-18a10 10 0 1 1 20 0C10-11 3-6 0 0Z"/><circle class="tn-hole" cy="-18" r="3.4"/></g><text class="tn-tip" y="-35" text-anchor="middle">Salem</text></g></a>
+<a class="tn-pin" href="city-pages/namakkal.html" data-city="namakkal" aria-label="Namakkal taxi routes"><g transform="translate(427.7 291.8)"><g class="tn-marker"><path class="tn-drop" d="M0 0C-3-6-10-11-10-18a10 10 0 1 1 20 0C10-11 3-6 0 0Z"/><circle class="tn-hole" cy="-18" r="3.4"/></g><text class="tn-tip" y="-35" text-anchor="middle">Namakkal</text></g></a>
+<a class="tn-pin" href="city-pages/erode.html" data-city="erode" aria-label="Erode taxi routes"><g transform="translate(373.2 280.6)"><g class="tn-marker"><path class="tn-drop" d="M0 0C-3-6-10-11-10-18a10 10 0 1 1 20 0C10-11 3-6 0 0Z"/><circle class="tn-hole" cy="-18" r="3.4"/></g><text class="tn-tip" y="-35" text-anchor="middle">Erode</text></g></a>
+<a class="tn-pin" href="city-pages/tirupur.html" data-city="tirupur" aria-label="Tiruppur taxi routes"><g transform="translate(326.0 304.5)"><g class="tn-marker"><path class="tn-drop" d="M0 0C-3-6-10-11-10-18a10 10 0 1 1 20 0C10-11 3-6 0 0Z"/><circle class="tn-hole" cy="-18" r="3.4"/></g><text class="tn-tip" y="-35" text-anchor="middle">Tiruppur</text></g></a>
+<a class="tn-pin" href="city-pages/coimbatore.html" data-city="coimbatore" aria-label="Coimbatore taxi routes"><g transform="translate(279.4 314.3)"><g class="tn-marker"><path class="tn-drop" d="M0 0C-3-6-10-11-10-18a10 10 0 1 1 20 0C10-11 3-6 0 0Z"/><circle class="tn-hole" cy="-18" r="3.4"/></g><text class="tn-tip" y="-35" text-anchor="middle">Coimbatore</text></g></a>
+<a class="tn-pin" href="city-pages/the-nilgiris.html" data-city="the-nilgiris" aria-label="The Nilgiris taxi routes"><g transform="translate(249.0 275.6)"><g class="tn-marker"><path class="tn-drop" d="M0 0C-3-6-10-11-10-18a10 10 0 1 1 20 0C10-11 3-6 0 0Z"/><circle class="tn-hole" cy="-18" r="3.4"/></g><text class="tn-tip" y="-35" text-anchor="middle">The Nilgiris</text></g></a>
+<a class="tn-pin" href="city-pages/karur.html" data-city="karur" aria-label="Karur taxi routes"><g transform="translate(415.8 318.1)"><g class="tn-marker"><path class="tn-drop" d="M0 0C-3-6-10-11-10-18a10 10 0 1 1 20 0C10-11 3-6 0 0Z"/><circle class="tn-hole" cy="-18" r="3.4"/></g><text class="tn-tip" y="-35" text-anchor="middle">Karur</text></g></a>
+<a class="tn-pin" href="city-pages/trichy.html" data-city="trichy" aria-label="Tiruchirappalli (Trichy) taxi routes"><g transform="translate(489.6 334.0)"><g class="tn-marker"><path class="tn-drop" d="M0 0C-3-6-10-11-10-18a10 10 0 1 1 20 0C10-11 3-6 0 0Z"/><circle class="tn-hole" cy="-18" r="3.4"/></g><text class="tn-tip" y="-35" text-anchor="middle">Tiruchirappalli (Trichy)</text></g></a>
+<a class="tn-pin" href="city-pages/thanjavur.html" data-city="thanjavur" aria-label="Thanjavur taxi routes"><g transform="translate(544.5 333.1)"><g class="tn-marker"><path class="tn-drop" d="M0 0C-3-6-10-11-10-18a10 10 0 1 1 20 0C10-11 3-6 0 0Z"/><circle class="tn-hole" cy="-18" r="3.4"/></g><text class="tn-tip" y="-35" text-anchor="middle">Thanjavur</text></g></a>
+<a class="tn-pin" href="city-pages/nagapattinam.html" data-city="nagapattinam" aria-label="Nagapattinam taxi routes"><g transform="translate(629.8 333.8)"><g class="tn-marker"><path class="tn-drop" d="M0 0C-3-6-10-11-10-18a10 10 0 1 1 20 0C10-11 3-6 0 0Z"/><circle class="tn-hole" cy="-18" r="3.4"/></g><text class="tn-tip" y="-35" text-anchor="middle">Nagapattinam</text></g></a>
+<a class="tn-pin" href="city-pages/dindigul.html" data-city="dindigul" aria-label="Dindigul taxi routes"><g transform="translate(401.5 377.7)"><g class="tn-marker"><path class="tn-drop" d="M0 0C-3-6-10-11-10-18a10 10 0 1 1 20 0C10-11 3-6 0 0Z"/><circle class="tn-hole" cy="-18" r="3.4"/></g><text class="tn-tip" y="-35" text-anchor="middle">Dindigul</text></g></a>
+<a class="tn-pin" href="city-pages/madurai.html" data-city="madurai" aria-label="Madurai taxi routes"><g transform="translate(417.1 422.6)"><g class="tn-marker"><path class="tn-drop" d="M0 0C-3-6-10-11-10-18a10 10 0 1 1 20 0C10-11 3-6 0 0Z"/><circle class="tn-hole" cy="-18" r="3.4"/></g><text class="tn-tip" y="-35" text-anchor="middle">Madurai</text></g></a>
+<a class="tn-pin" href="city-pages/ramanathapuram.html" data-city="ramanathapuram" aria-label="Ramanathapuram taxi routes"><g transform="translate(501.8 476.5)"><g class="tn-marker"><path class="tn-drop" d="M0 0C-3-6-10-11-10-18a10 10 0 1 1 20 0C10-11 3-6 0 0Z"/><circle class="tn-hole" cy="-18" r="3.4"/></g><text class="tn-tip" y="-35" text-anchor="middle">Ramanathapuram</text></g></a>
+<a class="tn-pin" href="city-pages/thoothukudi.html" data-city="thoothukudi" aria-label="Thoothukudi taxi routes"><g transform="translate(414.3 539.3)"><g class="tn-marker"><path class="tn-drop" d="M0 0C-3-6-10-11-10-18a10 10 0 1 1 20 0C10-11 3-6 0 0Z"/><circle class="tn-hole" cy="-18" r="3.4"/></g><text class="tn-tip" y="-35" text-anchor="middle">Thoothukudi</text></g></a>
+<a class="tn-pin" href="city-pages/tirunelveli.html" data-city="tirunelveli" aria-label="Tirunelveli taxi routes"><g transform="translate(361.7 543.1)"><g class="tn-marker"><path class="tn-drop" d="M0 0C-3-6-10-11-10-18a10 10 0 1 1 20 0C10-11 3-6 0 0Z"/><circle class="tn-hole" cy="-18" r="3.4"/></g><text class="tn-tip" y="-35" text-anchor="middle">Tirunelveli</text></g></a>
+<a class="tn-pin" href="city-pages/tenkasi.html" data-city="tenkasi" aria-label="Tenkasi taxi routes"><g transform="translate(314.9 520.8)"><g class="tn-marker"><path class="tn-drop" d="M0 0C-3-6-10-11-10-18a10 10 0 1 1 20 0C10-11 3-6 0 0Z"/><circle class="tn-hole" cy="-18" r="3.4"/></g><text class="tn-tip" y="-35" text-anchor="middle">Tenkasi</text></g></a>
+<a class="tn-pin" href="city-pages/kanyakumari.html" data-city="kanyakumari" aria-label="Kanyakumari taxi routes"><g transform="translate(340.0 607.8)"><g class="tn-marker"><path class="tn-drop" d="M0 0C-3-6-10-11-10-18a10 10 0 1 1 20 0C10-11 3-6 0 0Z"/><circle class="tn-hole" cy="-18" r="3.4"/></g><text class="tn-tip" y="-35" text-anchor="middle">Kanyakumari</text></g></a>
+</g></svg>
+</div>
+<p class="tn-map-note">Illustrative map. Tap a pin to view routes and fares.</p>
+</div>
+<div class="tn-side">
+<div class="tn-stats">
+<div><strong>42</strong><span>Districts &amp; cities served</span></div>
+<div><strong>25</strong><span>Key districts on the map</span></div>
+<div><strong>130 km</strong><span>Minimum trip distance</span></div>
+</div>
+<h3>Choose your city</h3>
+<div class="tn-chips"><a class="tn-chip" href="city-pages/ariyalur.html">Ariyalur</a><a class="tn-chip" href="city-pages/chengalpattu.html">Chengalpattu</a><a class="tn-chip is-key" href="city-pages/chennai.html" data-city="chennai">Chennai</a><a class="tn-chip is-key" href="city-pages/coimbatore.html" data-city="coimbatore">Coimbatore</a><a class="tn-chip is-key" href="city-pages/cuddalore.html" data-city="cuddalore">Cuddalore</a><a class="tn-chip is-key" href="city-pages/dharmapuri.html" data-city="dharmapuri">Dharmapuri</a><a class="tn-chip is-key" href="city-pages/dindigul.html" data-city="dindigul">Dindigul</a><a class="tn-chip is-key" href="city-pages/erode.html" data-city="erode">Erode</a><a class="tn-chip" href="city-pages/hosur.html">Hosur</a><a class="tn-chip" href="city-pages/kallakurichi.html">Kallakurichi</a><a class="tn-chip is-key" href="city-pages/kancheepuram.html" data-city="kancheepuram">Kancheepuram</a><a class="tn-chip is-key" href="city-pages/kanyakumari.html" data-city="kanyakumari">Kanyakumari</a><a class="tn-chip is-key" href="city-pages/karur.html" data-city="karur">Karur</a><a class="tn-chip is-key" href="city-pages/krishnagiri.html" data-city="krishnagiri">Krishnagiri</a><a class="tn-chip is-key" href="city-pages/madurai.html" data-city="madurai">Madurai</a><a class="tn-chip" href="city-pages/mayiladuthurai.html">Mayiladuthurai</a><a class="tn-chip" href="city-pages/mettupalayam.html">Mettupalayam</a><a class="tn-chip is-key" href="city-pages/nagapattinam.html" data-city="nagapattinam">Nagapattinam</a><a class="tn-chip" href="city-pages/nagercoil.html">Nagercoil</a><a class="tn-chip is-key" href="city-pages/namakkal.html" data-city="namakkal">Namakkal</a><a class="tn-chip" href="city-pages/perambalur.html">Perambalur</a><a class="tn-chip" href="city-pages/pollachi.html">Pollachi</a><a class="tn-chip" href="city-pages/pudukkottai.html">Pudukkottai</a><a class="tn-chip is-key" href="city-pages/ramanathapuram.html" data-city="ramanathapuram">Ramanathapuram</a><a class="tn-chip" href="city-pages/ranipet.html">Ranipet</a><a class="tn-chip is-key" href="city-pages/salem.html" data-city="salem">Salem</a><a class="tn-chip" href="city-pages/sivaganga.html">Sivaganga</a><a class="tn-chip is-key" href="city-pages/tenkasi.html" data-city="tenkasi">Tenkasi</a><a class="tn-chip is-key" href="city-pages/thanjavur.html" data-city="thanjavur">Thanjavur</a><a class="tn-chip is-key" href="city-pages/the-nilgiris.html" data-city="the-nilgiris">The Nilgiris</a><a class="tn-chip" href="city-pages/theni.html">Theni</a><a class="tn-chip is-key" href="city-pages/thoothukudi.html" data-city="thoothukudi">Thoothukudi</a><a class="tn-chip is-key" href="city-pages/tirunelveli.html" data-city="tirunelveli">Tirunelveli</a><a class="tn-chip" href="city-pages/tirupathur.html">Tirupathur</a><a class="tn-chip is-key" href="city-pages/tirupur.html" data-city="tirupur">Tiruppur</a><a class="tn-chip" href="city-pages/tiruvallur.html">Tiruvallur</a><a class="tn-chip is-key" href="city-pages/tiruvannamalai.html" data-city="tiruvannamalai">Tiruvannamalai</a><a class="tn-chip" href="city-pages/tiruvarur.html">Tiruvarur</a><a class="tn-chip is-key" href="city-pages/trichy.html" data-city="trichy">Tiruchirappalli (Trichy)</a><a class="tn-chip is-key" href="city-pages/vellore.html" data-city="vellore">Vellore</a><a class="tn-chip is-key" href="city-pages/villupuram.html" data-city="villupuram">Viluppuram</a><a class="tn-chip" href="city-pages/virudhunagar.html">Virudhunagar</a></div>
+<p class="tn-legend"><span class="tn-legend-dot"></span> Highlighted cities are the key districts shown on the map.</p>
+<a class="button button-primary" href="book-trip.html">Book Your Ride →</a>
+</div>
+</div>
+</div>
+</section>
+<!-- CONTACT -->
+<section class="section contact-section" id="contact">
+<div class="container contact-grid">
+<div>
+<p class="eyebrow dark-eyebrow">WE'RE HERE TO HELP</p>
+<h2>Ready for your next journey?</h2>
+<p>Send your trip details through WhatsApp and our team can help you with the next steps.</p>
+</div>
+<div class="contact-card">
+<span class="contact-label">CALL / WHATSAPP</span>
+<a href="tel:+919787235266">+91 97872 35266</a>
+<p>Tap below to start a booking enquiry.</p>
+<a class="button button-primary" href="https://wa.me/919787235266" rel="noopener" target="_blank">
+            Chat on WhatsApp →
+          </a>
+</div>
+</div>
+</section>
+</main>
+<!-- FOOTER -->
+<footer class="site-footer">
+<div class="container footer-main">
+<a class="brand footer-brand" href="index.html"><img class="brand-logo" src="assets/varun-logo.webp" alt="Varun One Way Taxi logo" decoding="async"/></a>
+<p>Your journey, our priority.<br/>Comfortable and convenient taxi booking.</p>
+<div class="footer-links"><a href="about.html">About</a><a href="cars.html">Our Cars</a><a href="services.html">Services</a><a href="book-trip.html">Book a Trip</a><a href="contact.html">Contact</a><a href="privacy-policy.html">Privacy Policy</a></div>
+</div>
+<section aria-label="Cabs service locations and contact details" class="footer-extra">
+<div class="footer-cabs"><h3>Cabs</h3><div class="footer-city-columns"><div><a href="city-pages/ariyalur.html">Ariyalur</a><a href="city-pages/cuddalore.html">Cuddalore</a><a href="city-pages/hosur.html">Hosur</a><a href="city-pages/karur.html">Karur</a><a href="city-pages/mettupalayam.html">Mettupalayam</a><a href="city-pages/perambalur.html">Perambalur</a><a href="city-pages/ranipet.html">Ranipet</a><a href="city-pages/thanjavur.html">Thanjavur</a><a href="city-pages/tirunelveli.html">Tirunelveli</a><a href="city-pages/tiruvannamalai.html">Tiruvannamalai</a><a href="city-pages/villupuram.html">Viluppuram</a></div><div><a href="city-pages/chengalpattu.html">Chengalpattu</a><a href="city-pages/dharmapuri.html">Dharmapuri</a><a href="city-pages/kallakurichi.html">Kallakurichi</a><a href="city-pages/krishnagiri.html">Krishnagiri</a><a href="city-pages/nagapattinam.html">Nagapattinam</a><a href="city-pages/pollachi.html">Pollachi</a><a href="city-pages/salem.html">Salem</a><a href="city-pages/the-nilgiris.html">The Nilgiris</a><a href="city-pages/tirupathur.html">Tirupathur</a><a href="city-pages/tiruvarur.html">Tiruvarur</a><a href="city-pages/virudhunagar.html">Virudhunagar</a></div><div><a href="city-pages/chennai.html">Chennai</a><a href="city-pages/dindigul.html">Dindigul</a><a href="city-pages/kancheepuram.html">Kancheepuram</a><a href="city-pages/madurai.html">Madurai</a><a href="city-pages/nagercoil.html">Nagercoil</a><a href="city-pages/pudukkottai.html">Pudukkottai</a><a href="city-pages/sivaganga.html">Sivaganga</a><a href="city-pages/theni.html">Theni</a><a href="city-pages/tirupur.html">Tiruppur</a><a href="city-pages/trichy.html">Tiruchirappalli (Trichy)</a></div><div><a href="city-pages/coimbatore.html">Coimbatore</a><a href="city-pages/erode.html">Erode</a><a href="city-pages/kanyakumari.html">Kanyakumari</a><a href="city-pages/mayiladuthurai.html">Mayiladuthurai</a><a href="city-pages/namakkal.html">Namakkal</a><a href="city-pages/ramanathapuram.html">Ramanathapuram</a><a href="city-pages/tenkasi.html">Tenkasi</a><a href="city-pages/thoothukudi.html">Thoothukudi</a><a href="city-pages/tiruvallur.html">Tiruvallur</a><a href="city-pages/vellore.html">Vellore</a></div></div></div>
+</section>
+<div class="container footer-bottom"><span>© <span id="year"></span> Varun One Way Taxi. All rights reserved.</span><span>Bookings: +91 97872 35266</span></div>
+</footer>
+
+<script src="location-autocomplete.js"></script><script src="script.js"></script>
+<a class="site-call-float" href="tel:+919787235266" aria-label="Call Varun One Way Taxi on +91 97872 35266"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02z"/></svg></a>
+<a class="site-whatsapp-float" href="https://wa.me/919787235266?text=Hello%20Varun%20One%20Way%20Taxi%2C%20I%20would%20like%20to%20enquire%20about%20a%20taxi%20booking." target="_blank" rel="noopener noreferrer" aria-label="Chat with Varun One Way Taxi on WhatsApp" title="Chat on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16 2.7C8.7 2.7 2.8 8.5 2.8 15.7c0 2.3.6 4.5 1.7 6.4L2.7 29l7.1-1.8c1.9 1 4 1.5 6.2 1.5h.1c7.2 0 13.1-5.9 13.1-13.1 0-3.5-1.4-6.8-3.8-9.2A13 13 0 0 0 16 2.7zm0 23.6h-.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.2 1.1 1.1-4.1-.3-.4a10.8 10.8 0 0 1-1.7-5.8C5 9.4 10 4.4 16.1 4.4c3 0 5.8 1.2 7.9 3.3s3.3 4.9 3.3 7.9c0 6.1-5 11.1-11.2 11.1z"/><path fill="currentColor" d="M22.1 18.4c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.7-1.7-.9-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.3 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg></a>
+</body>
+</html>

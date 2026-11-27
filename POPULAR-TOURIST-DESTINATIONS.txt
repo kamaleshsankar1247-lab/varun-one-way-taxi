@@ -1,0 +1,26 @@
+VARUN ONE WAY TAXI — 20 FEATURED TOURIST DESTINATIONS
+======================================================
+
+1. Chennai — Marina Beach and Kapaleeshwarar Temple
+2. Coimbatore — Adiyogi and Marudhamalai Temple
+3. Madurai — Meenakshi Amman Temple
+4. Tiruchirappalli (Trichy) — Rockfort and Ucchi Pillayar Temple
+5. Salem — Yercaud Lake and Hills
+6. Tiruppur — Thirumoorthy Dam and Hills
+7. Erode — Kodiveri Dam / Bhavani Sangameshwarar Temple
+8. Vellore — Golden Temple and Vellore Fort
+9. Tirunelveli — Nellaiappar Temple and Manjolai Hills
+10. Kanyakumari — Vivekananda Rock Memorial and Thiruvalluvar Statue
+11. Tiruvannamalai — Annamalaiyar Temple and Annamalai Hill
+12. Villupuram — Gingee Fort
+13. Dharmapuri — Hogenakkal Falls
+14. Dindigul — Dindigul Rock Fort
+15. Thanjavur — Brihadeeswarar Temple
+16. Cuddalore — Pichavaram Mangrove Forest
+17. Nagapattinam — Velankanni Basilica
+18. Ramanathapuram — Ramanathaswamy Temple and Dhanushkodi
+19. Thoothukudi — Thoothukudi coast / Tiruchendur Murugan Temple
+20. The Nilgiris — Ooty tea plantations and Ooty Lake
+
+Tiruvannamalai naming:
+The temple is referred to as Annamalaiyar Temple throughout this project.

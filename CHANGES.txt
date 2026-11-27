@@ -1,0 +1,92 @@
+LATEST UPDATE (10)
+- Pickup/Drop localities now cover ALL 42 city/district pages (about 445 localities): Chennai, Tiruvallur, Kancheepuram, Chengalpattu, Vellore, Ranipet, Tirupathur, Tiruvannamalai, Viluppuram, Kallakurichi, Cuddalore, Mayiladuthurai, Nagapattinam, Tiruvarur, Thanjavur, Ariyalur, Perambalur, Trichy, Pudukkottai, Karur, Namakkal, Salem, Dharmapuri, Krishnagiri, Hosur, Erode, Tiruppur, Coimbatore, Pollachi, Mettupalayam, The Nilgiris, Dindigul, Theni, Madurai, Sivaganga, Virudhunagar, Ramanathapuram, Thoothukudi, Tirunelveli, Tenkasi, Kanyakumari, Nagercoil. Suggestions show as "City - Area" and fill "Area, City, Tamil Nadu".
+- Search speed: built-in localities appear on every keystroke (no wait); live results follow and no longer repeat a built-in locality. Typing a district name lists its localities; typing only a few letters of many districts (e.g. "tiru") shows district names instead of a noisy mix. Aliases: ooty, tuticorin, nellai, kovai, madras, cape comorin, etc.
+- Locality coordinates are approximate centre points (used for distance and fare). Edit TN_AREAS in location-autocomplete.js to correct any point.
+- City Highlight photos corrected. These pages showed a photo of a DIFFERENT place and now use the Wikimedia Commons file named in IMAGE-SOURCES: Tiruppur (was a Murugan statue; now Amaravathi Dam), Kallakurichi (was the Madras High Court building; now Gomukhi Dam), Mettupalayam (was a paddy field; now Nilgiri Mountain Railway), Tenkasi (was a gopuram; now Courtallam Falls), Tirupathur (was a Hanuman statue; now Yelagiri Lake), Namakkal (was a close-up of the Anjaneyar idol; now Namakkal Fort), Dharmapuri (was a waterfall that looks like Athirappilly, Kerala; now Hogenakkal Falls), Karur (was a Hoysala-style temple; now Kalyana Pasupatheeswarar Temple). Menus and homepage cards use the same photos.
+- Salem label now reads "Yercaud Lake, Salem District"; Tiruppur and Tenkasi labels now say District Highlight (the dam and falls are outside the city itself).
+- The 8 replaced local .webp files in assets/districts are no longer used and can be deleted.
+- Before publishing, open Varun-internal-notes/check-images.py on a computer with internet: it tests every photo link.
+
+LATEST UPDATE (9)
+- Pickup/Drop: typing a city (Chennai, Trichy, Coimbatore, Madurai, Salem, Tiruppur, Erode, Vellore, Tirunelveli, Thanjavur, Hosur, Kancheepuram, Nagercoil) lists its localities as "City - Area"; typing an area name or "chennai por" narrows the list. Selecting one fills "Area, City, Tamil Nadu" with coordinates for distance and fare. Live online results are added after the built-in localities. Area points are approximate centres; edit TN_AREAS in location-autocomplete.js to add or correct areas.
+- WhatsApp message redesigned: title and section headings only in bold; sections Customer Details, Trip Details, Vehicle, Fare Details; one emoji. Passenger Count shows the vehicle capacity (the form has no passenger field).
+
+LATEST UPDATE (8)
+- WhatsApp message: "Driver Allowance" replaced by "Driver Batta: Rs 400" (x days for multi-day round trips), shown with the base fare line; Total Trip Fare says it includes Driver Batta.
+- Trip duration: now uses average taxi speeds (45 / 48 / 55 km/h by trip length) and never less than 1.3x the map time, rounded to 5 minutes. Example: about 190 km shows about 4 hours instead of 2 hr 30 min.
+- All 42 district pages now use the same framed-photo hero design (the Tiruvannamalai style).
+
+LATEST UPDATE (7)
+- Removed the "Type at least 2 letters..." helper text from Pickup and Drop.
+- "Use my current location" now appears in Pickup only; Drop never shows it.
+- Pickup and Drop share the same autocomplete: suggestions appear after 2 letters (200 ms), Tamil Nadu only.
+- Reliability: a built-in list of Tamil Nadu districts, major towns, airports, junctions, bus stands and landmarks shows instantly while typing; live results (Photon, then OpenStreetMap Nominatim) are added when available. If the online services are down, the built-in list still works.
+
+LATEST UPDATE (6)
+- District pages: 16 low-resolution photos (about 735 px wide) were stretched across a 1920 px hero, which made them blurry. They now show sharp at real size in a photo card, with a soft blurred backdrop. The other district pages already use 1920 px sources.
+- Pickup/Drop search returns Tamil Nadu places only (Photon: bounding box + state check; Google: restricted rectangle + Tamil Nadu check). Current location must be inside Tamil Nadu.
+- One compact route map (140 px tall); attribution reduced to a small "(c) OpenStreetMap contributors" link.
+- All Tamil text removed from the site (labels and "Use my current location" helper).
+- WhatsApp: the booking used to stop when the optional EmailJS step was not configured, so WhatsApp never opened. WhatsApp now always opens with the full message (desktop: new tab opened inside the click; Android/iPhone: same-tab link), with an "Open WhatsApp" fallback link. The page never says the booking was sent.
+
+LATEST UPDATE (3)
+- Privacy line is plain text with a policy link (no checkbox). Privacy Policy updated for the new booking flow.
+- Pickup Date + Return Date (required for round trips); 30-minute time slots; phone validation.
+- Booking message format updated for the WhatsApp webhook; the site never reports a booking as sent.
+- "Know Your Fare Before You Book" subsection; call button; nav underline.
+- On-page photo labels removed; one "Image credits" link kept on the Privacy Policy page.
+- Fixed: phone fare tables hid the Enquiry button; garbled "INNOVA CRYSTA Crysta" in enquiry messages;
+  unknown ?trip= values deselected the trip type; duplicate page descriptions.
+- Unused CSS removed; image preload, placeholders and caching rules added.
+- Old Gmail backend moved out of the website folder.
+
+LATEST UPDATE (2)
+- Faster images: local PNGs converted to WebP with smaller responsive sizes; lazy loading; homepage hero preloaded. Original PNG files are kept.
+- Removed the homepage "25 Important Districts, One Trusted Taxi Service" heading and its label.
+- Tamil Nadu map rebuilt from the supplied reference image (fixed pins removed; 25 clickable pins added).
+- Privacy checkbox (required) + separate policy link, with Continue to WhatsApp, above vehicle selection.
+- New content on About, Our Cars and Services pages only.
+- Fixed the "Choose Innova Crysta" link on Our Cars.
+
+LATEST UPDATE
+- Cabs dropdown: same 25 districts and same design on every page, including all district pages (also fixes the missing mobile menu there).
+- Booking form: Privacy Policy box and Continue to WhatsApp on one row below vehicle selection.
+- District fare tables: buttons now read "Enquiry" (same pre-filled enquiry link).
+- Tamil Nadu map: framed 3D styling; geometry and markers unchanged.
+- District photos replaced with Wikimedia Commons photos; captions updated. See photo-credits.html.
+- Subtle hover, float and entrance animations.
+
+VARUN ONE WAY TAXI — CHANGES IN THIS UPDATE
+===========================================
+BUG FIXES
+- Mobile: tapping Cabs / Book a Trip did nothing (focus handler re-closed the menu). Fixed; menu now expands in place.
+- Mobile: removed the invisible dropdown panel that left an empty gap in the menu.
+- City pages (mobile): hamburger button did nothing and tiny links were always showing. Now opens a proper menu.
+- Booking form (index + book-trip): "Continue to WhatsApp" button was above the form fields; moved below them.
+- Hero "Explore Our Cars" pointed at a missing #fleet anchor; now opens cars.html.
+- Removed 3 stray closing </div> tags from the footer of every main page, and a stray </img> on about.html.
+- Removed duplicate stacked WhatsApp buttons (index and all city pages).
+- City pages: if a district photo failed to load, the Tiruvannamalai temple photo was shown for EVERY district. Failed photos now simply hide instead of showing a wrong place.
+- Dropdown content no longer vanishes instantly on close; it stays while the panel fades out. Dropdown also eases away when hovering other menu items.
+
+NEW
+- Floating 3D dropdown animation for Cabs / Book a Trip (style.css, script.js).
+- Cabs dropdown on the homepage shows 25 key districts (all 42 remain on city pages, footer, other pages and the new map section).
+- Section "Cabs Across Tamil Nadu" (25 district photo cards) and "Our Serviceable Cities in Tamil Nadu" (map + all 42 cities).
+- privacy-policy.html, linked under the booking button and in every footer.
+- Subtle tilt/float/hover effects, disabled for reduced-motion users.
+
+DISTRICT PHOTOS
+- 13 of the 25 homepage photos are bundled in /assets (replace the same filename with an HD photo to upgrade).
+- 12 load from the external URLs already used by the city pages. Download licensed HD copies into /assets and update the src in index.html (class "district-card").
+
+LATEST UPDATE (4)
+- Cabs hover preview shows the hovered district only (vehicle photo never shown); 16 district photos now local WebP in assets/districts.
+- One-way and round-trip forms: email field removed; Return Date only for Round Trip (not before Pickup Date); Privacy Policy plain link; button "Get Estimation".
+- Get Estimation: validates, calculates distance/duration/fare, emails the owner via EmailJS, then opens WhatsApp. See README-SETUP.txt.
+- Fare section replaced with "Transparent Pricing, Stress-Free Travel". Business email removed from public pages. Photo credit pages moved out of the site folder.
+
+LATEST UPDATE (5)
+- Pickup/Drop location search: live suggestions with icons, main name + area, Tamil labels, clear button, swap button, current location, recent picks, map preview. Google Places (with key) or free Photon search.
+- Selected places supply exact coordinates for route distance, duration and fare.
+- Booking message now in WhatsApp bold style: 6-digit Booking ID, dd/mm/yyyy date, 07:30 PM time, Driver Allowance INCLUDED (fare = km x rate + Rs 400/day).

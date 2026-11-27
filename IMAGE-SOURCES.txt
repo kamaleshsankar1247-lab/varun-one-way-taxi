@@ -1,0 +1,46 @@
+DISTRICT PHOTO SOURCES (Wikimedia Commons)
+Open photo-credits.html to review every photo. Author and licence are on each file page.
+Photos load from the internet. Chosen by file title; check each one visually before publishing.
+
+ariyalur: https://commons.wikimedia.org/wiki/File:11th_century_Gangaikonda_Cholapuram_vimana_and_premises.jpg
+chengalpattu: https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Mahabalipuram_Shore_Temple.jpg
+chennai: https://commons.wikimedia.org/wiki/File:Marina_Beach_dusk_panorama.jpg
+coimbatore: https://commons.wikimedia.org/wiki/File:Adiyogi_Statue_at_Coimbatore%2C_Tamil_Nadu.jpg
+cuddalore: https://commons.wikimedia.org/wiki/File:Pichavaram_mangrove_forest_panorama.jpg
+dharmapuri: https://commons.wikimedia.org/wiki/File:Hogenakkal_Falls%2CTamil_Nadu.jpg
+dindigul: https://commons.wikimedia.org/wiki/File:Dindigul_Fort.jpg
+erode: https://commons.wikimedia.org/wiki/File:Bhavani-Kaveri-Sangamam.JPG
+hosur: https://commons.wikimedia.org/wiki/File:Sri_Chandra_Choodeswara_Temple.jpg
+kallakurichi: https://commons.wikimedia.org/wiki/File:Gomugi_dam.jpg
+kancheepuram: https://commons.wikimedia.org/wiki/File:KANCHI_KAILASANATHAR_TEMPLE_ARCHITECTURE.jpg
+kanyakumari: https://commons.wikimedia.org/wiki/File:Vivekananda_Rock_Memorial%2C_Kanyakumari.jpg
+karur: https://commons.wikimedia.org/wiki/File:Kalyana_Pasupatheewarar_Temple.JPG
+krishnagiri: https://commons.wikimedia.org/wiki/File:KRP_Dam.jpg
+madurai: https://commons.wikimedia.org/wiki/File:Golden_Lily_Pond_and_South_Gopuram_at_Meenakshi_Amman_Temple_%2C_Madurai.jpg
+mayiladuthurai: https://commons.wikimedia.org/wiki/File:Mayuranathar_Temple%2C_Mayiladuthurai.jpg
+mettupalayam: https://commons.wikimedia.org/wiki/File:Nilgiri_Mountain_Railway-NMR_X_37396_%28Neela_Kurinji%29-Kallar_railway_station-WUS05664.jpg
+nagapattinam: https://commons.wikimedia.org/wiki/File:Basilica_of_Our_Lady_of_Good_Health_in_Velankanni%2C_Tamil_Nadu.jpg
+nagercoil: https://commons.wikimedia.org/wiki/File:Thanumalayan_Temple%2C_Suchindram.jpg
+namakkal: https://commons.wikimedia.org/wiki/File:Namakkal_Fort_%282%29.jpg
+perambalur: https://commons.wikimedia.org/wiki/File:Ranjankudi_Fort_top_view.JPG
+pollachi: https://commons.wikimedia.org/wiki/File:Aliyar_Dam_Reservoir_Tamil_Nadu_India.jpg
+pudukkottai: https://commons.wikimedia.org/wiki/File:Thirumayam_Fort_in_Pudukkottai_District%2C_Tamil_Nadu%2C_India.jpg
+ramanathapuram: https://commons.wikimedia.org/wiki/File:Pamban_Bridge_connecting_Mandapam_and_Rameswaram_Island.jpg
+ranipet: https://commons.wikimedia.org/wiki/File:Delhi_gate_-_river_side_view.jpg
+salem: https://commons.wikimedia.org/wiki/File:Ornamental_lake-1-yercaud-salem-India.JPG
+sivaganga: https://commons.wikimedia.org/wiki/File:Kanadukathan_Palace_Chettinad_Architecture_near_Karaikudi.jpg
+tenkasi: https://commons.wikimedia.org/wiki/File:Courtallam_Main_Falls.JPG
+thanjavur: https://commons.wikimedia.org/wiki/File:A_view_of_Brihadeeswarar_Temple.jpg
+the-nilgiris: https://commons.wikimedia.org/wiki/File:Tea_Fields_Nilgiris_Ranges_Mynala_Dec25_A7CR_09866.jpg
+theni: https://commons.wikimedia.org/wiki/File:Upper_Manalar_Estate%2C_Meghamalai.jpg
+thoothukudi: https://commons.wikimedia.org/wiki/File:Tiruchendur_temple_seashore.jpg
+tirunelveli: https://commons.wikimedia.org/wiki/File:Tirunelveli_Nellaiappar_Temple_1.jpg
+tirupathur: https://commons.wikimedia.org/wiki/File:Yelagiri_Lake2.jpg
+tirupur: https://commons.wikimedia.org/wiki/File:Amaravathi_Dam_view.jpg
+tiruvallur: https://commons.wikimedia.org/wiki/File:India_-_Pulicat_Lake_-_023_-_lake_landscape.jpg
+tiruvannamalai: https://commons.wikimedia.org/wiki/File:Thiruvannamalai_Annamalaiyar_Temple_and_Annamalai_Mountain.jpg
+tiruvarur: https://commons.wikimedia.org/wiki/File:Sunset_at_the_Kamalalayam_Tank%2CThyagaraja_temple_%2CTiruvarur.jpg
+trichy: https://commons.wikimedia.org/wiki/File:Tiruchirappalli_Rock_Fort.jpg
+vellore: https://commons.wikimedia.org/wiki/File:Vellore_Fort_Tamil_Nadu-4.jpg
+villupuram: https://commons.wikimedia.org/wiki/File:Gingee_Fort_panorama.jpg
+virudhunagar: https://commons.wikimedia.org/wiki/File:Srivilliputhur_Andal_temple.jpg
